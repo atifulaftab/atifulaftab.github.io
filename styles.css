@@ -50,6 +50,11 @@ section[id] {
   scroll-margin-top: calc(var(--header) + 0.75rem);
 }
 
+#education,
+#edu-filters {
+  scroll-margin-top: 6.5rem;
+}
+
 body {
   margin: 0;
   font-family: var(--font);
@@ -350,7 +355,11 @@ html[data-theme="light"] .icon-sun { display: none; }
   color: var(--teal-text);
   font-weight: 600;
   margin-bottom: 0.8rem;
-  min-height: 1.5em;
+  min-height: 2.8em;
+}
+
+@media (min-width: 720px) {
+  .title-line { min-height: 1.6em; }
 }
 
 .caret {

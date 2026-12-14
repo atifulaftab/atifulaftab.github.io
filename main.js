@@ -333,7 +333,7 @@
     var el = document.getElementById("title-typed");
     var live = document.getElementById("title-live");
     if (!el) return;
-    var phrases = ["IT Project Manager", "Client Delivery Manager", "Service Delivery Lead"];
+    var phrases = ["IT Project Manager", "Client Delivery Manager", "Service Delivery Lead", "IT Support & Operations Manager"];
     if (reduce) {
       var all = phrases.join(" · ");
       el.textContent = all;
