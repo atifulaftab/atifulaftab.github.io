@@ -168,10 +168,20 @@ a:hover { text-decoration-thickness: 2px; }
 .nav-link {
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.92rem;
-  padding: 0.4rem 0.5rem;
+  font-size: 0.8rem;
+  padding: 0.35rem 0.42rem;
   border-radius: 999px;
+  white-space: nowrap;
 }
+
+.thesis-card .btn,
+.service-card .btn { margin-top: 0.35rem; }
+
+.thesis-card,
+.cert-card { max-width: 46rem; }
+
+.thesis-card .pills,
+.cert-card .pills { margin-bottom: 0.9rem; }
 
 .nav-link:hover { color: var(--text); }
 
