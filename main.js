@@ -179,6 +179,36 @@
     });
   });
 
+  var eduFilters = Array.prototype.slice.call(document.querySelectorAll("[data-edu]"));
+  function applyEdu(button) {
+    var level = button.getAttribute("data-edu");
+    eduFilters.forEach(function (item) {
+      var on = item === button;
+      item.setAttribute("aria-pressed", on ? "true" : "false");
+      item.tabIndex = on ? 0 : -1;
+    });
+    document.querySelectorAll("#education [data-level]").forEach(function (card) {
+      var show = level === "all" || card.getAttribute("data-level") === level;
+      card.hidden = !show;
+    });
+  }
+  eduFilters.forEach(function (button, index) {
+    button.addEventListener("click", function () {
+      applyEdu(button);
+    });
+    button.addEventListener("keydown", function (event) {
+      var next = null;
+      if (event.key === "ArrowRight") next = eduFilters[(index + 1) % eduFilters.length];
+      else if (event.key === "ArrowLeft") next = eduFilters[(index - 1 + eduFilters.length) % eduFilters.length];
+      else if (event.key === "Home") next = eduFilters[0];
+      else if (event.key === "End") next = eduFilters[eduFilters.length - 1];
+      if (!next) return;
+      event.preventDefault();
+      applyEdu(next);
+      next.focus();
+    });
+  });
+
   document.querySelectorAll(".project-card").forEach(function (card) {
     card.addEventListener("click", function () {
       openModal(card.getAttribute("data-project"), card);

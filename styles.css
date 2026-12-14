@@ -190,6 +190,12 @@ a:hover { text-decoration-thickness: 2px; }
   background: color-mix(in srgb, var(--teal) 28%, transparent);
 }
 
+.tab[aria-pressed="true"] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+}
+
 .nav-toggle {
   display: none;
   width: 2.75rem;

@@ -481,22 +481,63 @@
     <section class="section" id="education" aria-labelledby="education-heading">
       <div class="wrap">
         <p class="section-kicker">Education</p>
-        <h2 id="education-heading">Degrees</h2>
-        <ul class="edu-list">
-          <li class="edu-card reveal">
+        <h2 id="education-heading">School, college, and university.</h2>
+        <div class="tablist" role="group" aria-label="Filter education">
+          <button class="tab" type="button" data-edu="all" aria-pressed="true">All</button>
+          <button class="tab" type="button" data-edu="university" aria-pressed="false" tabindex="-1">University</button>
+          <button class="tab" type="button" data-edu="college" aria-pressed="false" tabindex="-1">College</button>
+          <button class="tab" type="button" data-edu="school" aria-pressed="false" tabindex="-1">School</button>
+        </div>
+        <ul class="edu-list" id="edu-list">
+          <li class="edu-card reveal" data-level="university">
+            <p class="card-kicker">University</p>
             <p class="when">2018 – 2020</p>
             <h3>MSc, Computer Science</h3>
-            <p>University of Manitoba, Canada</p>
+            <p>University of Manitoba · Winnipeg, Manitoba, Canada</p>
+            <button class="text-btn" type="button" aria-expanded="false" aria-controls="edu-msc">View details</button>
+            <div class="role-details" id="edu-msc" hidden>
+              <p>Master of Science in Computer Science.</p>
+            </div>
           </li>
-          <li class="edu-card reveal">
+          <li class="edu-card reveal" data-level="university">
+            <p class="card-kicker">University</p>
             <p class="when">2015 – 2017</p>
             <h3>MBA, Marketing</h3>
-            <p>University of Dhaka, Bangladesh</p>
+            <p>University of Dhaka · Dhaka, Bangladesh</p>
+            <button class="text-btn" type="button" aria-expanded="false" aria-controls="edu-mba">View details</button>
+            <div class="role-details" id="edu-mba" hidden>
+              <p>Master of Business Administration in Marketing.</p>
+            </div>
           </li>
-          <li class="edu-card reveal">
+          <li class="edu-card reveal" data-level="university">
+            <p class="card-kicker">University</p>
             <p class="when">2010 – 2014</p>
             <h3>BSc, Computer Science &amp; Engineering</h3>
-            <p>Ahsanullah University of Science and Technology, Bangladesh</p>
+            <p>Ahsanullah University of Science and Technology · Dhaka, Bangladesh</p>
+            <button class="text-btn" type="button" aria-expanded="false" aria-controls="edu-bsc">View details</button>
+            <div class="role-details" id="edu-bsc" hidden>
+              <p>Bachelor of Science in Computer Science and Engineering.</p>
+            </div>
+          </li>
+          <li class="edu-card reveal" data-level="college">
+            <p class="card-kicker">College</p>
+            <p class="when">2007 – 2009</p>
+            <h3>HSC, Science</h3>
+            <p>Dhaka College · Dhaka, Bangladesh</p>
+            <button class="text-btn" type="button" aria-expanded="false" aria-controls="edu-hsc">View details</button>
+            <div class="role-details" id="edu-hsc" hidden>
+              <p>Higher Secondary Certificate in Science.</p>
+            </div>
+          </li>
+          <li class="edu-card reveal" data-level="school">
+            <p class="card-kicker">School</p>
+            <p class="when">1997 – 2007</p>
+            <h3>SSC, Science</h3>
+            <p>Government Laboratory High School, Dhaka</p>
+            <button class="text-btn" type="button" aria-expanded="false" aria-controls="edu-ssc">View details</button>
+            <div class="role-details" id="edu-ssc" hidden>
+              <p>Secondary School Certificate in Science.</p>
+            </div>
           </li>
         </ul>
       </div>
